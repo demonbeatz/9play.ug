@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9Play</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="assets/logo.png" alt="9Play">
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Explore</a>
+        <a href="#">Library</a>
+        <a href="#">Trending</a>
+    </nav>
+
+    <label class="upload-btn">
+        Upload MP3
+        <input type="file" id="upload" accept="audio/*" hidden>
+    </label>
+    <button class="menu-toggle" id="menuToggle">
+☰
+</button>
+</header>
+
+<div class="container">
+
+    <div class="search-area">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search songs, artists, albums..."
+        >
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="results" class="results"></div>
+
+</div>
+<nav class="mobile-nav">
+
+    <a href="#">🏠<br>Home</a>
+
+    <a href="#">🔍<br>Search</a>
+
+    <a href="#">❤️<br>Liked</a>
+
+    <a href="#">🎵<br>Library</a>
+
+</nav>
+
+<div class="player">
+    <audio id="audioPlayer" controls></audio>
+</div>
+
+<div class="player">
+    <audio id="audioPlayer" controls></audio>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
